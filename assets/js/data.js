@@ -539,16 +539,16 @@
       category: "unity",
       categoryLabel: "Unity Game · In Development",
       image: local("digital/hegemony-steam/title-menu.jpg"),
-      summary: "A single-player PC version of the published card game: lead a sect against three AI leaders, with a story mode that teaches the cards. The demo is free on itch.io; the full game is planned for Steam.",
+      summary: "A single-player PC version of the published card game. Lead a sect against three AI leaders, or learn the game through a story chapter. The demo is free on itch.io; the full game is planned for Steam.",
       role: "Solo Developer · Game Design · Unity",
       tools: ["Unity 6", "C#", "WebGL", "Keyboard & controller input", "Localisation", "AI-assisted development"],
       facts: [["Platform", "Windows · Web demo"], ["Players", "1 vs 3 AI"], ["Languages", "English · Traditional Chinese"], ["Status", "Demo on itch.io · Steam planned"]],
-      intro: "The digital edition brings Hegemony of FAITH to PC as a single-player game. The card rules carry over from the Board Game Arena adaptation, and three AI leaders compete for believers using the same rules as a human player.",
+      intro: "The digital edition brings Hegemony of FAITH to PC as a single-player game. It keeps the rules of the published card game and replaces the other players with three AI leaders, so a full match can be played alone.",
       sections: [
         {
           kicker: "01 · From table to screen",
           title: "The published rules, played against AI",
-          body: ["Witch Hunt, Spread Rumors, Faith Debate and Faith War move believers between sects, just as in the physical game. When the game ends, the player holding the most Believer cards wins.", "The AI leaders follow the same rules as a human player: they are not dealt extra cards and cannot see hidden information."],
+          body: ["Matches follow the same rules as the physical game. The AI leaders play under those rules too: they get no extra cards and cannot see hidden information."],
           media: [
             media(local("digital/hegemony-steam/match.jpg"), "A match against three AI leaders"),
             media(local("digital/hegemony-steam/skill-select.jpg"), "Choosing a starting skill")
