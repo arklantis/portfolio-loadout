@@ -230,11 +230,11 @@
           ]
         },
         {
-          kicker: "04 · Digital adaptation",
-          title: "Turning table negotiation into readable online states",
-          body: ["The creator-side Board Game Arena implementation is in public beta testing. Actions that happen naturally around a table need explicit permissions, prompts, hidden-information handling and feedback online."],
-          points: ["Mapped physical rules into states and player actions", "Implemented the creator-side build, now in public beta testing", "Kept digital outcomes aligned with the published rules"],
-          links: [{ label: "Digital edition: single-player Unity version", url: "project.html?id=hegemony-digital" }],
+          kicker: "04 · Board Game Arena",
+          title: "The same game, played online with other players",
+          body: ["Hegemony of FAITH is on Board Game Arena in public beta, where groups play it online together. The rules are the same as the card game; actions that happen naturally around a table need explicit permissions, prompts, hidden-information handling and feedback online."],
+          points: ["Mapped the card game's rules into states and player actions", "Implemented the creator-side build, now in public beta testing", "Kept online outcomes identical to the card game"],
+          links: [{ label: "Play on Board Game Arena (beta)", url: "https://boardgamearena.com/gamepanel?game=hegemonyoffaith" }],
           videos: [
             {
               youtubeId: "yIpSJnHJE-w",
@@ -242,6 +242,12 @@
               caption: "Gameplay overview covering leader skills, believer recruitment, one-versus-all and one-versus-one confrontations, and final settlement."
             }
           ]
+        },
+        {
+          kicker: "05 · Single-player PC game",
+          title: "A separate game against AI, planned for Steam",
+          body: ["Separately from Board Game Arena, I am developing a single-player PC game: the same card game played against AI opponents, with a story mode that teaches the cards more gently than learning at the table. A free demo is on itch.io."],
+          links: [{ label: "Single-player PC game", url: "project.html?id=hegemony-digital" }]
         }
       ],
       collections: [
@@ -262,7 +268,8 @@
         }
       ],
       links: [
-        { label: "Digital edition (in development)", url: "project.html?id=hegemony-digital" },
+        { label: "Board Game Arena (beta)", url: "https://boardgamearena.com/gamepanel?game=hegemonyoffaith" },
+        { label: "Single-player PC game (in development)", url: "project.html?id=hegemony-digital" },
         { label: "BoardGameGeek", url: "https://boardgamegeek.com/boardgame/389029/hegemony-of-faith" },
         { label: "Rulebook", url: "https://www.yen-art.com/_files/ugd/e60170_5cb3cfd96fe04066a792f1b5440767d9.pdf" },
         { label: "Sale sheet", url: "https://www.yen-art.com/_files/ugd/e60170_78b0d991e56c4fd083280ccf2c75ad3a.pdf" },
@@ -533,35 +540,35 @@
     },
     {
       id: "hegemony-digital",
-      title: "Hegemony of FAITH — Digital Edition",
-      subtitle: "Single-player Unity adaptation · demo on itch.io",
+      title: "Hegemony of FAITH — Single-player PC Game",
+      subtitle: "The card game against AI · Steam planned · demo on itch.io",
       year: "2026–present",
       category: "unity",
       categoryLabel: "Unity Game · In Development",
       image: local("digital/hegemony-steam/title-menu.jpg"),
-      summary: "A single-player PC version of the published card game. Lead a sect against three AI leaders, or learn the game through a story chapter. The demo is free on itch.io; the full game is planned for Steam.",
+      summary: "The Hegemony of FAITH card game as a single-player PC game: the same play, against AI opponents, with a story mode that makes the cards easier to learn than at the table. Free demo on itch.io; the full game is planned for Steam.",
       role: "Solo Developer · Game Design · Unity",
       tools: ["Unity 6", "C#", "WebGL", "Keyboard & controller input", "Localisation", "AI-assisted development"],
-      facts: [["Platform", "Windows · Web demo"], ["Players", "1 vs 3 AI"], ["Languages", "English · Traditional Chinese"], ["Status", "Demo on itch.io · Steam planned"]],
-      intro: "The digital edition brings Hegemony of FAITH to PC as a single-player game. It keeps the rules of the published card game and replaces the other players with three AI leaders, so a full match can be played alone.",
+      facts: [["Platform", "PC (Windows) · browser demo"], ["Players", "1 vs 3 AI"], ["Languages", "English · Traditional Chinese"], ["Status", "Demo on itch.io · Steam planned"]],
+      intro: "Hegemony of FAITH, played the same way as the card game, on PC. Instead of gathering a group, one player faces three AI opponents. A story mode introduces the cards a few at a time, so the game is easier to pick up than from the rulebook at the table. More story chapters are planned.",
       sections: [
         {
-          kicker: "01 · From table to screen",
-          title: "The published rules, played against AI",
-          body: ["Matches follow the same rules as the physical game. The AI leaders play under those rules too: they get no extra cards and cannot see hidden information."],
-          media: [
-            media(local("digital/hegemony-steam/match.jpg"), "A match against three AI leaders"),
-            media(local("digital/hegemony-steam/skill-select.jpg"), "Choosing a starting skill")
-          ]
-        },
-        {
-          kicker: "02 · Story mode",
-          title: "A tutorial told as the first chapter",
-          body: ["Chapter 1 founds the player's sect and walks through each card in a guided match. Leaders are built from a paper-doll system, so every sect gets its own look."],
+          kicker: "01 · Story mode",
+          title: "Learning the cards through the story",
+          body: ["The story brings in the cards step by step inside a guided match, so new players learn how each one works as they play. Players found their own sect and design its leader. The demo includes Chapter 1; more chapters are planned for the full game."],
           media: [
             media(local("digital/hegemony-steam/found-sect.jpg"), "Founding a sect"),
             media(local("digital/hegemony-steam/story.jpg"), "Story dialogue in the village"),
             media(local("digital/hegemony-steam/tutorial.jpg"), "The guided tutorial match")
+          ]
+        },
+        {
+          kicker: "02 · Play against AI",
+          title: "The card game, against three AI opponents",
+          body: ["Matches play exactly like the card game. The AI opponents follow the same rules as a human player: they get no extra cards and cannot see hidden information."],
+          media: [
+            media(local("digital/hegemony-steam/match.jpg"), "A match against three AI opponents"),
+            media(local("digital/hegemony-steam/skill-select.jpg"), "Choosing a starting skill")
           ]
         },
         {
@@ -575,12 +582,12 @@
         {
           kicker: "04 · Status",
           title: "Public demo now, Steam release planned",
-          body: ["The demo, with Chapter 1 and unlimited AI matches, has been available on itch.io since December 2026 for Windows and the browser. The full game is in development and planned for release on Steam."]
+          body: ["A free demo with Chapter 1 and unlimited AI matches has been on itch.io since December 2026, for Windows and the browser. The full game is in development and planned for release on Steam. It is separate from the online multiplayer version on Board Game Arena."]
         }
       ],
       links: [
         { label: "Play the demo on itch.io", url: "https://ual-yen.itch.io/hof" },
-        { label: "Tabletop edition", url: "project.html?id=hegemony-bga" }
+        { label: "The card game and Board Game Arena", url: "project.html?id=hegemony-bga" }
       ]
     },
     {
