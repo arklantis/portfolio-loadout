@@ -246,8 +246,12 @@
         {
           kicker: "05 · Single-player PC game",
           title: "A separate game against AI, planned for Steam",
-          body: ["Separately from Board Game Arena, I am developing a single-player PC game: the same card game played against AI opponents, with a story mode that teaches the cards more gently than learning at the table. A free demo is on itch.io."],
-          links: [{ label: "Single-player PC game", url: "project.html?id=hegemony-digital" }]
+          body: ["After the Board Game Arena version reached public beta, I started a single-player PC game. It plays the same way as the card game, against three AI opponents, so one person can play a full match alone.", "Its story mode brings in the cards step by step, making the game easier to learn than from the rulebook at the table. A free demo with the first chapter is on itch.io, and the full game is planned for Steam."],
+          media: [
+            media(local("digital/hegemony-steam/tutorial.jpg"), "Story mode: learning the cards in a guided match"),
+            media(local("digital/hegemony-steam/match.jpg"), "A match against three AI opponents")
+          ],
+          links: [{ label: "See the single-player PC game", url: "project.html?id=hegemony-digital" }]
         }
       ],
       collections: [
