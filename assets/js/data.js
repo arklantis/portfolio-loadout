@@ -175,14 +175,6 @@
             {
                   "label": "Source and local setup",
                   "url": "https://github.com/arklantis/loop-garden"
-            },
-            {
-                  "label": "Interactive portfolio source",
-                  "url": "https://github.com/arklantis/portfolio-loadout"
-            },
-            {
-                  "label": "BGA development guidance",
-                  "url": "https://github.com/arklantis/bga-codex-agent"
             }
       ]
 },
