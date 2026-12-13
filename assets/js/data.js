@@ -31,7 +31,7 @@
     media("https://static.wixstatic.com/media/e60170_67abdb7821d04fbd9184104863f75d2b~mv2.jpg", "Game on the Taiwan Boardgame Design display"),
     media("https://static.wixstatic.com/media/e60170_16c7488b4313458f851cf38398c0cfb2~mv2.jpg", "European demo session at SPIEL Essen"),
     media("https://static.wixstatic.com/media/e60170_66d60b0a59fa4f828eb78d5d29787a40~mv2.jpg", "Components during play"),
-    media("https://static.wixstatic.com/media/e60170_6d25ec6eaa4a453da3caafdc312db3ee~mv2.jpg", "With the publishing partner at SPIEL Essen"),
+    media("https://static.wixstatic.com/media/e60170_6d25ec6eaa4a453da3caafdc312db3ee~mv2.jpg", "At SPIEL Essen"),
     media("https://static.wixstatic.com/media/e60170_e31738adb37b4be4b24a7f3746526000~mv2.jpg", "Hegemony of FAITH on display"),
     media("https://static.wixstatic.com/media/e60170_f5fe533268fc468ea3c81e6e31f55101~mv2.jpg", "SPIEL Essen promotional poster"),
     media("https://static.wixstatic.com/media/e60170_d2e56e039ac54b1b892c0d51ecc83232~mv2.jpg", "SPIEL Essen event record"),
@@ -182,17 +182,17 @@
     {
       id: "hegemony-bga",
       title: "Hegemony of FAITH",
-      subtitle: "Published party card game and BGA public beta",
+      subtitle: "Self-published party card game and BGA public beta",
       year: "2023–present",
       category: "tabletop",
       categoryLabel: "Tabletop & System Design",
       featured: true,
       size: "wide",
       image: "https://static.wixstatic.com/media/e60170_799424338d784bcea077755896c2aebc~mv2.jpg/v1/fit/w_1600,h_900,q_90/02_JPG.jpg",
-      summary: "A 4–8 player party card game about belief, betrayal and control, published in Chinese and English and playable online on Board Game Arena (public beta). Now in development: a single-player PC game against AI, planned for Steam.",
+      summary: "A 4–8 player party card game about belief, betrayal and control, self-published in Chinese and English editions and playable online on Board Game Arena (public beta). Now in development: a single-player PC game against AI, planned for Steam.",
       role: "Lead Game Designer · Visual & Product Design · BGA Adaptation",
       tools: ["Rules design", "Tabletop prototyping", "Component design", "BGA Studio", "PHP", "JavaScript"],
-      facts: [["Players", "4–8"], ["Play time", "40–60 min"], ["Published", "Chinese 2023 · English 2024"], ["Current work", "Single-player PC game"]],
+      facts: [["Players", "4–8"], ["Play time", "40–60 min"], ["Self-published", "Chinese 2023 · English 2024"], ["Current work", "Single-player PC game"]],
       intro: "Each player leads a sect and tries to finish with the most believers. Power is unstable: leaders can surrender, merge sects, betray allies or continue as wanderers. The game is playable online on Board Game Arena in public beta, and a single-player PC version is now in development.",
       sections: [
         {
@@ -213,9 +213,9 @@
           ]
         },
         {
-          kicker: "03 · Published editions",
+          kicker: "03 · Self-published editions",
           title: "From Taiwan release to international demonstrations",
-          body: ["The Chinese edition was published in Taiwan in 2023. The English edition followed in 2024 for the UK and EU market.", "The English edition was showcased and sold at UK Games Expo 2024 and SPIEL Essen in 2024 and 2025. Both SPIEL Essen appearances were with TBD."],
+          body: ["I self-published the Chinese edition in Taiwan in 2023, then printed a separate English edition in 2024 for UK and European players.", "The English edition was showcased and sold at UK Games Expo 2024 and SPIEL Essen in 2024 and 2025. Both SPIEL Essen appearances were with TBD."],
           media: [
             media("https://static.wixstatic.com/media/e60170_c4f969686b2644dbb7b9c62522fcf82c~mv2.jpeg", "Live demo at UK Games Expo"),
             media("https://static.wixstatic.com/media/e60170_e2fb1f20752240848f088ca4e20cad02~mv2.jpg", "UK Games Expo booth"),
@@ -255,7 +255,7 @@
             media(local("hegemony/faith02.jpg"), "Card artwork and printed components"),
             media(local("hegemony/playtest-table.jpg"), "Playtest session"),
             media(local("hegemony/playtest-cards.jpg"), "Cards in play"),
-            media("https://static.wixstatic.com/media/e60170_274a2eec3eea4a6fbd4d09e716d91d0a~mv2.jpg", "Published game box")
+            media("https://static.wixstatic.com/media/e60170_274a2eec3eea4a6fbd4d09e716d91d0a~mv2.jpg", "Printed game box")
           ]
         },
         {
