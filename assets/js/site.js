@@ -88,16 +88,21 @@
     items.forEach(item => observer.observe(item));
   };
 
+  // Featured projects in display order; the first one spans the full width.
+  const featuredOrder = ["hegemony-bga", "hegemony-digital", "ui-production", "loop-garden", "batch-renamer", "slime-material"];
+  const featuredProjects = () => projects.filter(project => project.featured)
+    .sort((a, b) => featuredOrder.indexOf(a.id) - featuredOrder.indexOf(b.id));
+
   const renderFeatured = () => {
     const target = document.querySelector("#featured-projects");
     if (!target) return;
-    target.innerHTML = projects.filter(project => project.featured).slice(0, 4).map(card).join("");
+    target.innerHTML = featuredProjects().slice(0, 6).map(card).join("");
   };
 
   const renderIndex = (filter = "all") => {
     const target = document.querySelector("#project-index");
     if (!target) return;
-    let selected = filter === "all" ? projects.filter(project => project.featured) : projects.filter(project => project.category === filter);
+    let selected = filter === "all" ? featuredProjects() : projects.filter(project => project.category === filter);
     if (filter === "tabletop") {
       const tabletopOrder = ["hegemony-bga", "my-plates", "spaghetti", "night-thieving-rats"];
       selected = selected.sort((a,b) => tabletopOrder.indexOf(a.id) - tabletopOrder.indexOf(b.id));

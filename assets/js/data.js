@@ -126,6 +126,7 @@
 },
 {
       "id": "loop-garden",
+      "featured": true,
       "title": "Loop Garden",
       "subtitle": "A browser music sketchpad with editable arrangements",
       "year": "2026",
@@ -188,11 +189,11 @@
       featured: true,
       size: "wide",
       image: "https://static.wixstatic.com/media/e60170_799424338d784bcea077755896c2aebc~mv2.jpg/v1/fit/w_1600,h_900,q_90/02_JPG.jpg",
-      summary: "A 4–8 player party card game about belief, betrayal and control, published in Chinese and English and available for public beta testing on Board Game Arena.",
+      summary: "A 4–8 player party card game about belief, betrayal and control, published in Chinese and English and playable online on Board Game Arena (public beta). Now in development: a single-player PC game against AI, planned for Steam.",
       role: "Lead Game Designer · Visual & Product Design · BGA Adaptation",
       tools: ["Rules design", "Tabletop prototyping", "Component design", "BGA Studio", "PHP", "JavaScript"],
-      facts: [["Players", "4–8"], ["Play time", "40–60 min"], ["Published", "Chinese 2023 · English 2024"], ["Current work", "BGA public beta"]],
-      intro: "Each player leads a sect and tries to finish with the most believers. Power is unstable: leaders can surrender, merge sects, betray allies or continue as wanderers. The same system is now being translated into explicit online states and actions for the BGA adaptation, now in public beta testing.",
+      facts: [["Players", "4–8"], ["Play time", "40–60 min"], ["Published", "Chinese 2023 · English 2024"], ["Current work", "Single-player PC game"]],
+      intro: "Each player leads a sect and tries to finish with the most believers. Power is unstable: leaders can surrender, merge sects, betray allies or continue as wanderers. The game is playable online on Board Game Arena in public beta, and a single-player PC version is now in development.",
       sections: [
         {
           kicker: "01 · Game brief",
@@ -536,6 +537,7 @@
     },
     {
       id: "hegemony-digital",
+      featured: true,
       title: "Hegemony of FAITH — Single-player PC Game",
       subtitle: "The card game against AI · Steam planned · demo on itch.io",
       year: "2026–present",
