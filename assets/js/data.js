@@ -326,7 +326,7 @@
       summary: "A 5–8 player social-deduction game where the argument is not only who to trust, but which chest actually holds the peanuts.",
       role: "Lead Game Designer · Visual Design",
       tools: ["Hidden roles", "Social deduction", "Information design", "Physical prototyping"],
-      facts: [["Players", "5–8"], ["Play time", "25–40 min"], ["Published", "Taiwan · Chinese edition"], ["Year", "2022"]],
+      facts: [["Players", "5–8"], ["Play time", "25–40 min"], ["Commission", "Taiwan · Chinese edition"], ["Year", "2022"]],
       intro: "The King hides the peanuts, roles act in secret and the group must imprison one suspect before choosing a chest. Thieves, guards and third-party roles can all change the final result.",
       sections: [
         { kicker: "01 · Core structure", title: "Deduce a location through behaviour and action order", body: ["Each role acts during the night: chests can move, identities can be checked and traps can be set. Discussion begins only after all hidden actions are complete."], points: ["Secret roles and ordered night actions", "One group imprisonment decision", "One final chest selection", "Kingdom, thieves and rare third-party victories"] },
@@ -336,7 +336,7 @@
           media("https://static.wixstatic.com/media/e60170_e7b7a8eed47c4d0d9b508ded48cb5c7e~mv2.png", "Prison card"),
           media("https://static.wixstatic.com/media/e60170_6bfdab135b7243088c0cf4fd6d13ab13~mv2.png", "Peanut prop")
         ] },
-        { kicker: "03 · Status", title: "Published in Taiwan", body: ["The Chinese edition was published in Taiwan in December 2022. The original portfolio lists the game as Chinese-only."] }
+        { kicker: "03 · Status", title: "Commissioned and released, 2022", body: ["Designed for a private client, who produced and sold a small print run in Taiwan in December 2022. I am credited as game designer on the printed game, which was released in Chinese only."] }
       ],
       links: [{ label: "Chinese gameplay video", url: "https://www.youtube.com/watch?v=nvNp37JKRFA" }]
     },
