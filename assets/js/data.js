@@ -31,7 +31,7 @@
     media("https://static.wixstatic.com/media/e60170_67abdb7821d04fbd9184104863f75d2b~mv2.jpg", "Game on the Taiwan Boardgame Design display"),
     media("https://static.wixstatic.com/media/e60170_16c7488b4313458f851cf38398c0cfb2~mv2.jpg", "European demo session at SPIEL Essen"),
     media("https://static.wixstatic.com/media/e60170_66d60b0a59fa4f828eb78d5d29787a40~mv2.jpg", "Components during play"),
-    media("https://static.wixstatic.com/media/e60170_6d25ec6eaa4a453da3caafdc312db3ee~mv2.jpg", "At SPIEL Essen"),
+    media("https://static.wixstatic.com/media/e60170_6d25ec6eaa4a453da3caafdc312db3ee~mv2.jpg", "At the TBD booth at SPIEL Essen"),
     media("https://static.wixstatic.com/media/e60170_e31738adb37b4be4b24a7f3746526000~mv2.jpg", "Hegemony of FAITH on display"),
     media("https://static.wixstatic.com/media/e60170_f5fe533268fc468ea3c81e6e31f55101~mv2.jpg", "SPIEL Essen promotional poster"),
     media("https://static.wixstatic.com/media/e60170_d2e56e039ac54b1b892c0d51ecc83232~mv2.jpg", "SPIEL Essen event record"),
