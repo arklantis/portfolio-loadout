@@ -234,6 +234,7 @@
           title: "Turning table negotiation into readable online states",
           body: ["The creator-side Board Game Arena implementation is in public beta testing. Actions that happen naturally around a table need explicit permissions, prompts, hidden-information handling and feedback online."],
           points: ["Mapped physical rules into states and player actions", "Implemented the creator-side build, now in public beta testing", "Kept digital outcomes aligned with the published rules"],
+          links: [{ label: "Digital edition: single-player Unity version", url: "project.html?id=hegemony-digital" }],
           videos: [
             {
               youtubeId: "yIpSJnHJE-w",
@@ -261,6 +262,7 @@
         }
       ],
       links: [
+        { label: "Digital edition (in development)", url: "project.html?id=hegemony-digital" },
         { label: "BoardGameGeek", url: "https://boardgamegeek.com/boardgame/389029/hegemony-of-faith" },
         { label: "Rulebook", url: "https://www.yen-art.com/_files/ugd/e60170_5cb3cfd96fe04066a792f1b5440767d9.pdf" },
         { label: "Sale sheet", url: "https://www.yen-art.com/_files/ugd/e60170_78b0d991e56c4fd083280ccf2c75ad3a.pdf" },
@@ -527,6 +529,58 @@
         { title: "Packaging", items: list("visual/packages", Array.from({length:7},(_,i)=>`package${String(i+1).padStart(2,"0")}.jpg`), packageCaptions) },
         { title: "Product catalogue", items: list("visual/catalogue", Array.from({length:11},(_,i)=>`catalogue${String(i+1).padStart(2,"0")}.jpg`), catalogueCaptions) },
         { title: "Spatial & 3D studies", items: [...list("visual/3d", Array.from({length:6},(_,i)=>`3d-${String(i+1).padStart(2,"0")}.jpg`), spatialCaptions), media(local("visual/3d/doll-design.jpg"), "Doll design")] }
+      ]
+    },
+    {
+      id: "hegemony-digital",
+      title: "Hegemony of FAITH — Digital Edition",
+      subtitle: "Single-player Unity adaptation · demo on itch.io",
+      year: "2026–present",
+      category: "unity",
+      categoryLabel: "Unity Game · In Development",
+      image: local("digital/hegemony-steam/title-menu.jpg"),
+      summary: "A single-player PC version of the published card game: lead a sect against three AI leaders, with a story mode that teaches the cards. The demo is free on itch.io; the full game is planned for Steam.",
+      role: "Solo Developer · Game Design · Unity",
+      tools: ["Unity 6", "C#", "WebGL", "Keyboard & controller input", "Localisation", "AI-assisted development"],
+      facts: [["Platform", "Windows · Web demo"], ["Players", "1 vs 3 AI"], ["Languages", "English · Traditional Chinese"], ["Status", "Demo on itch.io · Steam planned"]],
+      intro: "The digital edition brings Hegemony of FAITH to PC as a single-player game. The card rules carry over from the Board Game Arena adaptation, and three AI leaders compete for believers using the same rules as a human player.",
+      sections: [
+        {
+          kicker: "01 · From table to screen",
+          title: "The published rules, played against AI",
+          body: ["Witch Hunt, Spread Rumors, Faith Debate and Faith War move believers between sects, just as in the physical game. When the game ends, the player holding the most Believer cards wins.", "The AI leaders follow the same rules as a human player: they are not dealt extra cards and cannot see hidden information."],
+          media: [
+            media(local("digital/hegemony-steam/match.jpg"), "A match against three AI leaders"),
+            media(local("digital/hegemony-steam/skill-select.jpg"), "Choosing a starting skill")
+          ]
+        },
+        {
+          kicker: "02 · Story mode",
+          title: "A tutorial told as the first chapter",
+          body: ["Chapter 1 founds the player's sect and walks through each card in a guided match. Leaders are built from a paper-doll system, so every sect gets its own look."],
+          media: [
+            media(local("digital/hegemony-steam/found-sect.jpg"), "Founding a sect"),
+            media(local("digital/hegemony-steam/story.jpg"), "Story dialogue in the village"),
+            media(local("digital/hegemony-steam/tutorial.jpg"), "The guided tutorial match")
+          ]
+        },
+        {
+          kicker: "03 · Controls & platforms",
+          title: "Mouse, keyboard or controller",
+          body: ["The game plays with mouse and keyboard or an Xbox controller, and both can be rebound separately. A built-in Cards & Rules book explains the game in English and Traditional Chinese. The web build runs in the browser and saves progress there."],
+          media: [
+            media(local("digital/hegemony-steam/rules.jpg"), "Cards & Rules book")
+          ]
+        },
+        {
+          kicker: "04 · Status",
+          title: "Public demo now, Steam release planned",
+          body: ["The demo, with Chapter 1 and unlimited AI matches, has been available on itch.io since December 2026 for Windows and the browser. The full game is in development and planned for release on Steam."]
+        }
+      ],
+      links: [
+        { label: "Play the demo on itch.io", url: "https://ual-yen.itch.io/hof" },
+        { label: "Tabletop edition", url: "project.html?id=hegemony-bga" }
       ]
     },
     {

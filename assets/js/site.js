@@ -134,12 +134,15 @@
     }).join("")}
   </div>` : "";
 
+  // Links to other pages of this site stay in the same tab; external links open a new one.
+  const linkTarget = url => /^https?:/i.test(url) ? ` target="_blank" rel="noreferrer"` : "";
+
   const sectionMarkup = section => `
     <section class="case-section reveal ${section.missing ? "missing" : ""}">
       <p class="eyebrow">${section.kicker || "Project detail"}</p><h2>${section.title}</h2>
       ${(section.body || []).map(paragraph => `<p>${paragraph}</p>`).join("")}
       ${section.points ? `<ul>${section.points.map(point => `<li>${point}</li>`).join("")}</ul>` : ""}
-      ${section.links?.length ? `<div class="button-row">${section.links.map(link => `<a class="button button-outline" href="${escapeAttr(link.url)}" target="_blank" rel="noreferrer">${link.label} &rarr;</a>`).join("")}</div>` : ""}
+      ${section.links?.length ? `<div class="button-row">${section.links.map(link => `<a class="button button-outline" href="${escapeAttr(link.url)}"${linkTarget(link.url)}>${link.label} &rarr;</a>`).join("")}</div>` : ""}
       ${section.note ? `<aside class="case-note"><strong>Current evidence status</strong><p>${section.note}</p></aside>` : ""}
       ${videoMarkup(section.videos)}
       ${mediaMarkup(section.media, section.title)}
@@ -192,7 +195,7 @@
         <div class="case-media reveal"><img src="${project.image}" alt="${project.title} project"></div>
         <div class="case-facts reveal">${facts.map(([label,value]) => `<div class="case-fact"><span>${label}</span><strong>${value}</strong></div>`).join("")}</div>
         <div class="case-layout">
-          <aside class="case-side reveal"><p>Equipped toolkit</p><div class="case-tools">${(project.tools || []).map(tool => `<span>${tool}</span>`).join("")}</div>${project.links ? `<div class="case-links">${project.links.map(link => `<a class="text-link" href="${link.url}" target="_blank" rel="noreferrer">${link.label} &rarr;</a>`).join("")}</div>` : ""}</aside>
+          <aside class="case-side reveal"><p>Equipped toolkit</p><div class="case-tools">${(project.tools || []).map(tool => `<span>${tool}</span>`).join("")}</div>${project.links ? `<div class="case-links">${project.links.map(link => `<a class="text-link" href="${link.url}"${linkTarget(link.url)}>${link.label} &rarr;</a>`).join("")}</div>` : ""}</aside>
           <div class="case-content">${project.contentWarning ? `<p class="case-warning reveal"><strong>Content warning</strong>${project.contentWarning}</p>` : ""}<p class="case-intro reveal">${project.intro || project.summary}</p>${sections.map(sectionMarkup).join("")}</div>
         </div>
         ${project.collections?.length ? `<section class="case-library"><header class="case-library-heading reveal"><p class="eyebrow">Evidence library</p><h2>Open the full project archive.</h2><p>The main case above is the recruiter summary. These grouped files preserve the complete visual material from the previous portfolio.</p></header>${project.collections.map(collectionMarkup).join("")}</section>` : ""}
