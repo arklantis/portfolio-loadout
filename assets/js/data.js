@@ -114,11 +114,11 @@
                   ]
             },
             {
-                  "kicker": "04 · Development and limits",
+                  "kicker": "04 · Development",
                   "title": "A working private prototype",
                   "body": [
                         "The project combines a product specification with AI-assisted implementation. Source includes React and TypeScript interfaces for search, contributions and moderation, alongside evidence handling and interface tests.",
-                        "Public access and open source are future goals. Demonstration records are illustrative; the project does not yet establish public adoption or validated user outcomes."
+                        "Public access and open source are future goals. Demonstration records are illustrative."
                   ]
             }
       ],
@@ -133,7 +133,7 @@
       "category": "ui",
       "categoryLabel": "Product & Interaction Design",
       "image": "https://raw.githubusercontent.com/arklantis/loop-garden/main/docs/screenshot.png",
-      "summary": "An experimental music tool combining humming, keyboard input and direct note editing in a four-track workspace.",
+      "summary": "A browser music tool combining humming, keyboard input and direct note editing in a four-track workspace.",
       "role": "Independent project · Interaction design and implementation",
       "tools": [
             "HTML",
@@ -144,7 +144,7 @@
       "facts": [
             [
                   "Status",
-                  "Experimental prototype"
+                  "Playable in browser"
             ],
             [
                   "Tracks",
@@ -165,16 +165,20 @@
                   ]
             },
             {
-                  "kicker": "02 · Scope",
-                  "title": "An experimental prototype",
+                  "kicker": "02 · Privacy and review",
+                  "title": "Everything runs in the browser",
                   "body": [
-                        "Humming transcription works best with one clear voice and can make pitch and timing mistakes. Users review and edit the detected notes. Audio processing runs in the browser. External AI arrangement requests use copy-and-paste JSON; the app does not call an AI API."
+                        "Audio is processed on the user's device, with no account or install. Detected notes appear for review before they change the composition."
                   ]
             }
       ],
       "links": [
             {
-                  "label": "Source and local setup",
+                  "label": "Try it in your browser",
+                  "url": "https://arklantis.github.io/loop-garden/"
+            },
+            {
+                  "label": "Source on GitHub",
                   "url": "https://github.com/arklantis/loop-garden"
             }
       ]
@@ -250,7 +254,7 @@
       collections: [
         {
           title: "Physical game & playtesting",
-          intro: "Local development and playtest material retained from the previous portfolio.",
+          intro: "Photos from local development and playtesting.",
           items: [
             media(local("hegemony/faith02.jpg"), "Card artwork and printed components"),
             media(local("hegemony/playtest-table.jpg"), "Playtest session"),
@@ -260,7 +264,7 @@
         },
         {
           title: "Event evidence",
-          intro: "The complete retained event gallery from SPIEL Essen, UK Games Expo, Taiwan sales events, university and industry talks, and local cultural activities.",
+          intro: "Photos from SPIEL Essen, UK Games Expo, Taiwan sales events, university and industry talks, and local cultural activities.",
           items: eventGallery
         }
       ],
@@ -268,8 +272,8 @@
         { label: "Board Game Arena (beta)", url: "https://boardgamearena.com/gamepanel?game=hegemonyoffaith" },
         { label: "Single-player PC game (in development)", url: "project.html?id=hegemony-digital" },
         { label: "BoardGameGeek", url: "https://boardgamegeek.com/boardgame/389029/hegemony-of-faith" },
-        { label: "Rulebook", url: "https://www.yen-art.com/_files/ugd/e60170_5cb3cfd96fe04066a792f1b5440767d9.pdf" },
-        { label: "Sale sheet", url: "https://www.yen-art.com/_files/ugd/e60170_78b0d991e56c4fd083280ccf2c75ad3a.pdf" },
+        { label: "Rulebook", url: "assets/docs/hegemony-of-faith-rulebook.pdf" },
+        { label: "Sale sheet", url: "assets/docs/hegemony-of-faith-sale-sheet.pdf" },
         { label: "Designer interview", url: "https://www.youtube.com/watch?v=7aBDD6dQsJg" },
         { label: "Opinionated Gamers preview", url: "https://opinionatedgamers.com/2024/10/05/dale-yu-preview-of-hegemony-of-faith/" },
         { label: "Board's Eye View", url: "https://www.boardseyeview.net/post/hegemony-of-faith" }
@@ -351,12 +355,12 @@
       summary: "A Global Game Jam card-game prototype about repairing matching plate sets while opponents smash, steal and swap pieces.",
       role: "Game Designer · Illustrator",
       tools: ["Set collection", "Card balancing", "Illustration", "Rapid prototyping"],
-      facts: [["Players", "2–4"], ["Play time", "20–30 min"], ["Origin", "Global Game Jam 2020"], ["Status", "Prototype · not published"]],
+      facts: [["Players", "2–4"], ["Play time", "20–30 min"], ["Origin", "Global Game Jam 2020"], ["Status", "Playtested prototype"]],
       intro: "Players score by rebuilding plates from coloured fragments. A completed plate is valuable, but it can still be broken, so every turn asks whether to build your own set or disrupt someone else's.",
       sections: [
         { kicker: "01 · Deck", title: "Ninety-two cards with flexible combination rules", body: ["The deck combines 1/6, 2/6 and wild 3/6 plate pieces with Swap, Steal, Hammer and Skip cards."], points: ["40 one-sixth pieces", "16 two-sixth pieces", "8 wild three-sixth pieces", "28 special-action cards"] },
         { kicker: "02 · Play pattern", title: "Build, watch and interfere", body: ["Matching colours restore plates. Special cards can destroy progress or move pieces, so timing and observation matter as much as collecting."], points: ["Completed plates score more", "Wild pieces create flexible combinations", "Opponent sets remain interactable", "Aggressive play is balanced against finishing your own orders"] },
-        { kicker: "03 · Status", title: "A complete prototype still open to refinement", body: ["The rules and visual design were completed and playtested during Global Game Jam 2020. The project has not been published."] }
+        { kicker: "03 · Status", title: "A complete, playtested prototype", body: ["Designed, illustrated and playtested during Global Game Jam 2020."] }
       ],
       collections: [{ title: "Card set", items: [
         media("https://static.wixstatic.com/media/e60170_4278d06b86d64fc2987b55802f3b3c79~mv2.png", "1/6 plate pieces"),
@@ -385,10 +389,9 @@
       sections: [
         { kicker: "01 · Design focus", title: "Immediate comprehension without dense text", body: ["The system uses connected shapes, visible paths and physical placement so younger and casual players can understand the board quickly."], points: ["Every tile connects", "Placement can redirect opponents", "Long tiles recover paths that leave the plate", "Ingredients change the value of a route"] },
         { kicker: "02 · Components", title: "A complete tactile prototype", body: ["The set contains one plate board, 35 square spaghetti tiles, four rectangular tiles, one scoreboard and eight player tokens."], media: list("boardgames/spaghetti", ["board.png", "square-tiles.png", "rectangle-tile.png", "scoreboard.png", "tokens.png"], ["Plate board", "Square spaghetti tiles", "Long reconnecting tile", "Scoreboard", "Player tokens"]) },
-        { kicker: "03 · Status", title: "Rules, visuals and English prototype complete", body: ["The game was developed and playtested in 2019. It remains an unpublished prototype with room for further pacing adjustments."] }
+        { kicker: "03 · Status", title: "Rules, visuals and English prototype complete", body: ["Designed and playtested in 2019."] }
       ],
       links: [
-        { label: "Rulebook", url: "https://www.yen-art.com/_files/ugd/e60170_ca22d7d36acf4b4dad4b2dae6efd25c2.pdf" },
         { label: "Development log", url: "https://yensgame.wordpress.com/2019/10/11/board-game-design-2/" }
       ]
     },
@@ -415,7 +418,7 @@
     {
       id: "slime-material",
       title: "Slime Shader",
-      subtitle: "Adjustable UE5 material, deformation and early VFX study",
+      subtitle: "Adjustable UE5 material and deformation study",
       year: "2025",
       category: "technical",
       categoryLabel: "Technical Art · Unreal",
@@ -424,7 +427,7 @@
       summary: "A real-time slime material with adjustable glow, distortion, translucency, WPO deformation and Blueprint-driven squash and stretch.",
       role: "Shader Development · Parameter Design · Blueprint Prototyping",
       tools: ["Unreal Engine 5", "Material Editor", "Material Instances", "Blueprint"],
-      facts: [["Engine", "Unreal Engine 5"], ["Material", "Fully parameterised"], ["Motion", "WPO + Blueprint"], ["Status", "Study · VFX in progress"]],
+      facts: [["Engine", "Unreal Engine 5"], ["Material", "Fully parameterised"], ["Motion", "WPO + Blueprint"], ["Status", "Real-time study"]],
       intro: "The material can move between a clean translucent state and a more active wet surface. Its controls are exposed in a material instance so artists can tune the result without editing the graph.",
       sections: [
         { kicker: "01 · Surface states", title: "One material, two readable behaviours", body: ["The surface-intense variation increases normal distortion, glow and WPO movement. The cleaner state lowers the normal response for calmer moments."], videos: [
@@ -434,7 +437,7 @@
         { kicker: "02 · Artist controls", title: "Parameters exposed where iteration happens", body: ["Glow intensity, panning speed, normal distortion, WPO magnitude and opacity can be adjusted in real time through the material instance."], media: [media(local("technical/slime/instance-control.png"), "Material instance control panel")] },
         { kicker: "03 · Material breakdown", title: "Colour, opacity, normal, glow and position offset", body: ["The graph separates the main surface responsibilities so each behaviour can be tuned independently."], media: list("technical/slime", ["material-base.jpg", "material-opacity.jpg", "material-normal.jpg", "material-glow.jpg", "material-wpo.jpg"], ["Base colour", "Opacity", "Normal distortion", "Glow", "World-position offset"]) },
         { kicker: "04 · Blueprint motion", title: "Squash and stretch through controlled mesh scaling", body: ["A Blueprint timeline drives X, Y and Z scale values during jumps and landings."], media: [media(local("technical/slime/blueprint.jpg"), "Blueprint scale timeline")], videos: [{ src: local("technical/slime/slime-motion.mp4"), caption: "Squash-and-stretch movement test" }] },
-        { kicker: "05 · In progress", title: "Trail and droplet VFX remain under refinement", body: ["A ground-hugging trail and small moving droplets are visible in the prototype. They are still being adjusted for timing, scale and fluid feel."] }
+        { kicker: "05 · Trail and droplets", title: "Effects that follow the movement", body: ["The prototype also includes a ground-hugging trail and small moving droplets."] }
       ]
     },
     {
@@ -463,7 +466,7 @@
         { label: "Wewanted", url: "https://wewanted.com.tw/" },
         { label: "BAF Figma prototype", url: "https://www.figma.com/proto/9k5rgUNp0hZNVqVeoFhZfX/Bio-architecture?node-id=0-1&t=kPdTPrEspmyqRIJE-1" },
         { label: "iMedia", url: "https://imedia.culture.tw/zh_tw/index" },
-        { label: "Digital Video Preservation", url: "http://imedia.culture.tw/channel/cksmh/zh_tw/index" },
+        { label: "Digital Video Preservation", url: "https://imedia.culture.tw/channel/cksmh/zh_tw/index" },
         { label: "Hanlin Education", url: "https://2-6kids.com/" }
       ]
     },
@@ -475,7 +478,7 @@
       category: "art",
       categoryLabel: "2D Art · Game Visuals",
       image: "https://static.wixstatic.com/media/e60170_384c7588e278494ca4a379d6eea26da3~mv2.jpg",
-      summary: "A complete migration of the original 2D portfolio: environments, storyboards, character sheets, props and game UI.",
+      summary: "Environments, storyboards, character sheets, props and game UI.",
       role: "Concept Art · Character & Asset Design · UI Visuals",
       tools: ["Digital painting", "2D illustration", "Character design", "Game UI", "Asset sheets"],
       facts: [["Groups", "Concept · Character · UI"], ["Focus", "Game art contexts"], ["Source", "Personal and game projects"]],
@@ -521,11 +524,11 @@
       category: "art",
       categoryLabel: "Visual Design Archive",
       image: local("visual/logos/Logo01.jpg"),
-      summary: "Earlier visual identity and production work retained as a complete supporting archive rather than presented as current game-design case studies.",
+      summary: "Visual identity, print, packaging, catalogue and spatial design work.",
       role: "Brand Identity · Layout · Packaging · 3D Visualisation",
       tools: ["Illustrator", "Photoshop", "Print layout", "Brand systems", "3D visualisation"],
-      facts: [["Archive groups", "6"], ["Purpose", "Supporting visual range"], ["Position", "Earlier work"]],
-      intro: "These pieces show the visual foundation behind later UI and game work. They are grouped by output so recruiters can inspect the range without confusing them with the main game-design portfolio.",
+      facts: [["Archive groups", "6"], ["Includes", "Branding · print · packaging"], ["Position", "Earlier work"]],
+      intro: "Branding, print and packaging work, grouped by output.",
       collections: [
         { title: "Brand identities", items: list("visual/logos", Array.from({length:17},(_,i)=>`Logo${String(i+1).padStart(2,"0")}.jpg`), logoCaptions) },
         { title: "Business cards", items: list("visual/cards", Array.from({length:8},(_,i)=>`card${String(i+1).padStart(2,"0")}.jpg`), cardCaptions) },
@@ -603,7 +606,7 @@
       intro: "Run Ducks externalises indecision. Each duck represents a player-defined option, then sprinting, fatigue and speed parameters resolve the race.",
       sections: [
         { kicker: "Core loop", title: "Input options, watch the race, accept the answer", body: ["The short loop is designed for repeat use rather than mastery."], points: ["Player-defined option labels", "Randomised duck statistics", "Animator state transitions", "Visual and behaviour variation each round"] },
-        { kicker: "Prototype status", title: "A functional experiment in chance and choice", body: ["The current version is playable. Ideas such as betting logic, more duck variants and themeable tracks remain possible extensions."] }
+        { kicker: "Prototype status", title: "A functional experiment in chance and choice", body: ["The current version is playable on itch.io."] }
       ],
       collections: [{ title: "Game & animation", items: [
         media("https://static.wixstatic.com/media/e60170_d474d25106044fb09e6605225f4a3d5d~mv2.jpg", "Race scene"),
@@ -628,7 +631,7 @@
       intro: "Players control Clay Gray, an outsider who can shift votes and alter the village population. Dialogue sets an initial direction, but systemic interference can reverse it.",
       sections: [
         { kicker: "Structure", title: "Political alignment followed by direct intervention", body: ["The project combines dialogue-based alignment with post-decision control over villagers and votes."], points: ["Dual-phase gameplay", "Items that alter votes", "Persistent village status", "Multi-ending event triggers", "A protagonist who changes with the political state"] },
-        { kicker: "Development note", title: "A complete first version of a larger simulation idea", body: ["The prototype includes 12 endings and a full decision-feedback loop. More characters and deeper political archetypes were left as possible expansions."] }
+        { kicker: "Development note", title: "A complete playable version", body: ["The prototype includes 12 endings and a full decision-feedback loop."] }
       ],
       collections: [{ title: "Screens and systems", items: list("digital/booboisie", ["booboisie01.jpg","booboisie02.jpg","booboisie03.jpg","booboisie04.jpg","booboisie05.jpg","booboisie06.jpg"], ["Game overview", "Village politician", "Story interaction", "Village state", "Items and influence", "Clay's changes"]) }],
       links: [{ label: "Play on itch.io", url: "https://ual-yen.itch.io/booboisie" }, { label: "Development log", url: "https://yensgame.wordpress.com/2021/01/14/final-major-project-development-process/" }]
@@ -644,11 +647,11 @@
       summary: "An escape-room prototype that asks players to fold real origami pieces and show them to the camera to unlock digital progress.",
       role: "Full Game Development",
       tools: ["Unity", "C#", "Vuforia", "AR recognition", "Instruction design"],
-      facts: [["Platform", "Android prototype"], ["Input", "Printed origami + camera"], ["Status", "Paused · no longer maintained"]],
+      facts: [["Platform", "Android prototype"], ["Input", "Printed origami + camera"], ["Status", "Archived prototype"]],
       intro: "Origami Room tests whether a physical instruction, a handmade object and an AR recognition step can form one readable puzzle loop.",
       sections: [
         { kicker: "Interaction", title: "Fold an object, present it, unlock the next clue", body: ["Players print the paper, follow in-game folding guidance and use the finished object as a camera-recognised input."], points: ["Hybrid physical/digital play", "Vuforia object recognition", "Printable assets", "Instruction clarity and scan reliability"] },
-        { kicker: "Status", title: "A working experiment limited by device compatibility", body: ["The Android build is no longer actively maintained. Device and Vuforia compatibility made further development impractical without a broader rebuild."] }
+        { kicker: "Status", title: "A working Android prototype", body: ["Built in 2020 with Unity and Vuforia."] }
       ],
       collections: [{ title: "Escape-room screens", items: [
         media("https://static.wixstatic.com/media/e60170_af5b430983f24de69b3b64fc03dddcee~mv2.jpg", "Escape room"),
@@ -694,7 +697,7 @@
       intro: "The player only needs to walk from a bus stop to a museum. The difficulty comes from the body: pressing too quickly increases fatigue, while heartbeat and dialogue make the effort visible.",
       sections: [
         { kicker: "Mechanic", title: "Simple input shaped by stamina", body: ["There is no time limit and no score. The player balances pace against exhaustion until the character reaches the destination."], points: ["Based on lived experience", "Fatigue linked to input pace", "Dynamic heartbeat feedback", "Dialogue that responds to the character's condition"] },
-        { kicker: "Status", title: "A complete short experience", body: ["The current version is complete and available on itch.io. The original idea left room for more autobiographical scenes."] }
+        { kicker: "Status", title: "A complete short experience", body: ["The current version is complete and available on itch.io."] }
       ],
       collections: [{ title: "Journey screens", items: list("digital/walking-day", ["walking-day.jpg","walk01.jpg","walk02.jpg","walk03.jpg"], ["Main game scene", "Intro", "Walking sequence", "Interface and dialogue"]) }],
       links: [{ label: "Play on itch.io", url: "https://ual-yen.itch.io/autobiographical" }, { label: "Development log", url: "https://yensgame.wordpress.com/2020/04/21/autobiographical-games/" }]

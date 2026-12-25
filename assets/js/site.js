@@ -139,8 +139,8 @@
     }).join("")}
   </div>` : "";
 
-  // Links to other pages of this site stay in the same tab; external links open a new one.
-  const linkTarget = url => /^https?:/i.test(url) ? ` target="_blank" rel="noreferrer"` : "";
+  // Links to other pages of this site stay in the same tab; external links and PDFs open a new one.
+  const linkTarget = url => /^https?:|\.pdf$/i.test(url) ? ` target="_blank" rel="noreferrer"` : "";
 
   const sectionMarkup = section => `
     <section class="case-section reveal ${section.missing ? "missing" : ""}">
@@ -203,7 +203,7 @@
           <aside class="case-side reveal"><p>Equipped toolkit</p><div class="case-tools">${(project.tools || []).map(tool => `<span>${tool}</span>`).join("")}</div>${project.links ? `<div class="case-links">${project.links.map(link => `<a class="text-link" href="${link.url}"${linkTarget(link.url)}>${link.label} &rarr;</a>`).join("")}</div>` : ""}</aside>
           <div class="case-content">${project.contentWarning ? `<p class="case-warning reveal"><strong>Content warning</strong>${project.contentWarning}</p>` : ""}<p class="case-intro reveal">${project.intro || project.summary}</p>${sections.map(sectionMarkup).join("")}</div>
         </div>
-        ${project.collections?.length ? `<section class="case-library"><header class="case-library-heading reveal"><p class="eyebrow">Evidence library</p><h2>Open the full project archive.</h2><p>The main case above is the recruiter summary. These grouped files preserve the complete visual material from the previous portfolio.</p></header>${project.collections.map(collectionMarkup).join("")}</section>` : ""}
+        ${project.collections?.length ? `<section class="case-library"><header class="case-library-heading reveal"><p class="eyebrow">Evidence library</p><h2>Open the full project archive.</h2><p>More images from this project.</p></header>${project.collections.map(collectionMarkup).join("")}</section>` : ""}
       </article>
       <section class="case-next reveal"><p class="eyebrow">Next mission</p><h2>${next.title}</h2><a class="button button-outline" href="project.html?id=${next.id}">Open mission &rarr;</a></section>
       <dialog class="media-lightbox" data-lightbox-dialog><button type="button" data-lightbox-close aria-label="Close image">Close</button><figure><img alt=""><figcaption></figcaption></figure></dialog>`;
