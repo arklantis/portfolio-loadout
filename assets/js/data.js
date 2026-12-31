@@ -66,8 +66,8 @@
       "year": "2026",
       "category": "ui",
       "categoryLabel": "Product & Interaction Design",
-      "image": "assets/media/rental-ledger-cover.svg",
-      "summary": "A private MVP for address-based rental histories, structured contributions and evidence review.",
+      "image": "assets/media/rental-ledger-cover.svg?v=20261231-1",
+      "summary": "A concept and working prototype for address-based rental histories, structured contributions and evidence review.",
       "role": "Independent product concept · AI-assisted development",
       "tools": [
             "Product specification",
@@ -79,7 +79,7 @@
       "facts": [
             [
                   "Status",
-                  "Private pilot MVP"
+                  "Concept · working prototype"
             ],
             [
                   "Market",
@@ -90,7 +90,7 @@
                   "Private repository"
             ]
       ],
-      "intro": "Rental advertisements describe what is available now. Rental Ledger explores how people could inspect the history of an address: tenancy periods, rent and recorded property events. The MVP remains a private pilot.",
+      "intro": "Rental advertisements describe what is available now. Rental Ledger explores how people could inspect the history of an address: tenancy periods, rent and recorded property events. It is a concept with a working prototype, shown with sample data.",
       "sections": [
             {
                   "kicker": "01 · Product scope",
@@ -115,7 +115,7 @@
             },
             {
                   "kicker": "04 · Development",
-                  "title": "A working private prototype",
+                  "title": "A working prototype",
                   "body": [
                         "The project combines a product specification with AI-assisted implementation. Source includes React and TypeScript interfaces for search, contributions and moderation, alongside evidence handling and interface tests.",
                         "Public access and open source are future goals. Demonstration records are illustrative."
